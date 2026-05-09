@@ -1,0 +1,157 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.song-card {
+  position: relative;
+  display: grid;
+  grid-template-columns: 30px minmax(0, 1fr) 34px;
+  align-items: center;
+  gap: 10px;
+  min-height: 54px;
+  padding: 8px 13px;
+  border-radius: 8px;
+  color: rgba(255, 255, 255, 0.92);
+  outline: 0;
+  transition:
+    background 220ms ease,
+    box-shadow 220ms ease,
+    color 220ms ease;
+
+  &:hover,
+  &:focus-visible {
+    background: rgba(255, 255, 255, 0.07);
+  }
+
+  &:focus-visible {
+    box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.28);
+  }
+
+  &.is-active {
+    background: rgba(255, 255, 255, 0.105);
+    box-shadow:
+      inset 0 0 0 1px rgba(255, 255, 255, 0.035),
+      0 18px 35px rgba(0, 0, 0, 0.2);
+  }
+}
+
+.song-card__cover-wrap {
+  position: relative;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.08);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.22);
+}
+
+.song-card__cover {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.song-card__play {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: rgba(0, 0, 0, 0.45);
+  color: #fff;
+  opacity: 0;
+  transform: scale(0.92);
+  transition:
+    opacity 180ms ease,
+    transform 180ms ease;
+
+  svg {
+    width: 14px;
+    height: 14px;
+    margin-left: 1px;
+  }
+}
+
+.song-card:hover .song-card__play,
+.song-card:focus-visible .song-card__play,
+.song-card.is-active .song-card__play {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.song-card__meta {
+  @include text-ellipsis;
+  display: grid;
+  gap: 1px;
+
+  strong,
+  span {
+    @include text-ellipsis;
+  }
+
+  strong {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0;
+  }
+
+  span {
+    color: rgba(255, 255, 255, 0.48);
+    font-size: 9px;
+    font-weight: 500;
+  }
+}
+
+.song-card__duration {
+  color: rgba(255, 255, 255, 0.58);
+  font-size: 11px;
+  text-align: right;
+}
+
+.song-card__menu {
+  position: absolute;
+  right: 8px;
+  opacity: 0;
+  transform: translateX(6px);
+  transition:
+    opacity 180ms ease,
+    transform 180ms ease;
+}
+
+.song-card:hover .song-card__menu,
+.song-card:focus-within .song-card__menu {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.song-card__menu-button {
+  @include button-reset;
+  @include focus-ring;
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.26);
+  color: rgba(255, 255, 255, 0.72);
+
+  svg {
+    width: 15px;
+    height: 15px;
+  }
+
+  &:hover {
+    color: #fff;
+    background: rgba(255, 255, 255, 0.13);
+  }
+}
+
+@include respond-down(xs) {
+  .song-card {
+    grid-template-columns: 36px minmax(0, 1fr) 34px;
+    min-height: 58px;
+  }
+
+  .song-card__cover-wrap {
+    width: 36px;
+    height: 36px;
+  }
+}

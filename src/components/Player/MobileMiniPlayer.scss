@@ -1,0 +1,91 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.mobile-mini-player {
+  position: fixed;
+  right: auto;
+  bottom: 12px;
+  left: 12px;
+  z-index: $z-floating;
+  display: none;
+  grid-template-columns: 34px 42px minmax(0, 1fr) 38px 38px;
+  align-items: center;
+  gap: 9px;
+  width: calc(100vw - 24px);
+  max-width: 460px;
+  min-height: 62px;
+  padding: 10px;
+  border-radius: 18px;
+  background: rgba(12, 12, 12, 0.82);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  box-shadow: 0 22px 62px rgba(0, 0, 0, 0.38);
+  backdrop-filter: blur(28px);
+}
+
+.mobile-mini-player img {
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.mobile-mini-player__meta {
+  @include text-ellipsis;
+  display: grid;
+  gap: 2px;
+
+  strong,
+  span {
+    @include text-ellipsis;
+  }
+
+  strong {
+    font-size: 13px;
+    font-weight: 800;
+  }
+
+  span {
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 11px;
+  }
+}
+
+.mobile-mini-player button {
+  @include button-reset;
+  @include focus-ring;
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+  color: rgba(255, 255, 255, 0.82);
+
+  svg {
+    width: 17px;
+    height: 17px;
+  }
+
+  &:hover {
+    color: #fff;
+    background: rgba(255, 255, 255, 0.15);
+  }
+}
+
+.mobile-mini-player__queue {
+  background: rgba(255, 255, 255, 0.07);
+}
+
+@include respond-down(sm) {
+  .mobile-mini-player {
+    display: grid;
+  }
+}
+
+@include respond-down(xxs) {
+  .mobile-mini-player {
+    grid-template-columns: 32px 40px minmax(0, 1fr) 36px 36px;
+    gap: 7px;
+    padding: 9px;
+  }
+}

@@ -1,0 +1,50 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.mobile-menu {
+  --bs-offcanvas-width: min(82vw, 330px);
+  background: rgba(6, 6, 6, 0.94);
+  color: #fff;
+  border-right: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(28px);
+}
+
+.mobile-menu__title {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 850;
+}
+
+.mobile-menu__nav {
+  display: grid;
+  gap: 10px;
+  padding-top: 12px;
+}
+
+.mobile-menu__link {
+  @include focus-ring;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 14px;
+  border-radius: 12px;
+  color: rgba(255, 255, 255, 0.62);
+  font-weight: 700;
+  transition:
+    background 180ms ease,
+    color 180ms ease,
+    transform 180ms ease;
+
+  svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  &:hover,
+  &.is-active {
+    background: rgba(255, 255, 255, 0.1);
+    color: #fff;
+    transform: translateX(2px);
+  }
+}

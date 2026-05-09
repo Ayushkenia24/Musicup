@@ -1,0 +1,40 @@
+@use '../../styles/mixins' as *;
+
+.brand-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  color: #fff;
+  font-weight: 850;
+  line-height: 1;
+}
+
+.brand-logo__mark {
+  display: grid;
+  place-items: center;
+  width: 27px;
+  height: 27px;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at 32% 24%, rgba(255, 255, 255, 0.95), rgba(255, 255, 255, 0.84) 48%, rgba(255, 255, 255, 0.7)),
+    #fff;
+  color: #090706;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.28);
+
+  svg {
+    width: 15px;
+    height: 15px;
+    stroke-width: 2.6;
+  }
+}
+
+.brand-logo__text {
+  @include text-ellipsis;
+  font-size: 16px;
+}
+
+.brand-logo--compact {
+  gap: 0;
+}

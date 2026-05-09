@@ -1,0 +1,162 @@
+[
+  {
+    "id": "starboy",
+    "title": "Starboy",
+    "thumbnail": "starboy.svg",
+    "musicUrl": "starboy.mp3",
+    "duration": "4:16",
+    "artistName": "The Weeknd",
+    "popularity": 98,
+    "palette": ["#1005ff", "#ff2a68", "#06030f"]
+  },
+  {
+    "id": "demons",
+    "title": "Demons",
+    "thumbnail": "demons.svg",
+    "musicUrl": "demons.mp3",
+    "duration": "5:24",
+    "artistName": "Imagine Dragons",
+    "popularity": 93,
+    "palette": ["#894253", "#234a65", "#120c14"]
+  },
+  {
+    "id": "mouth-of-the-river",
+    "title": "Mouth of the river",
+    "thumbnail": "mouth-of-the-river.svg",
+    "musicUrl": "mouth-of-the-river.mp3",
+    "duration": "6:23",
+    "artistName": "Imagine Dragons",
+    "popularity": 89,
+    "palette": ["#0bd3d3", "#126f8c", "#071116"]
+  },
+  {
+    "id": "ghost-stories",
+    "title": "Ghost Stories",
+    "thumbnail": "ghost-stories.svg",
+    "musicUrl": "ghost-stories.mp3",
+    "duration": "3:10",
+    "artistName": "Coldplay",
+    "popularity": 91,
+    "palette": ["#c7d3ff", "#354b80", "#060914"]
+  },
+  {
+    "id": "sparks",
+    "title": "Sparks",
+    "thumbnail": "sparks.svg",
+    "musicUrl": "sparks.mp3",
+    "duration": "4:23",
+    "artistName": "Coldplay",
+    "popularity": 88,
+    "palette": ["#f5b335", "#f35a28", "#160a02"]
+  },
+  {
+    "id": "viva-la-vida",
+    "title": "Viva La Vida",
+    "thumbnail": "viva-la-vida.svg",
+    "musicUrl": "viva-la-vida.mp3",
+    "duration": "5:32",
+    "artistName": "Coldplay",
+    "popularity": 99,
+    "palette": ["#b98642", "#c83920", "#0a0704"]
+  },
+  {
+    "id": "hymn-for-the-weekend",
+    "title": "Hymn for the weekend",
+    "thumbnail": "hymn-for-the-weekend.svg",
+    "musicUrl": "hymn-for-the-weekend.mp3",
+    "duration": "2:23",
+    "artistName": "Coldplay",
+    "popularity": 96,
+    "palette": ["#3fd3a6", "#7255ec", "#0b1021"]
+  },
+  {
+    "id": "pain",
+    "title": "Pain",
+    "thumbnail": "pain.svg",
+    "musicUrl": "pain.mp3",
+    "duration": "3:12",
+    "artistName": "Ryan Jones",
+    "popularity": 84,
+    "palette": ["#ff9bd7", "#9a6bf4", "#100716"]
+  },
+  {
+    "id": "midnight-city",
+    "title": "Midnight City",
+    "thumbnail": "midnight-city.svg",
+    "musicUrl": "midnight-city.mp3",
+    "duration": "4:03",
+    "artistName": "M83",
+    "popularity": 92,
+    "palette": ["#ffcf54", "#2948ff", "#060816"]
+  },
+  {
+    "id": "instant-crush",
+    "title": "Instant Crush",
+    "thumbnail": "instant-crush.svg",
+    "musicUrl": "instant-crush.mp3",
+    "duration": "5:37",
+    "artistName": "Daft Punk",
+    "popularity": 90,
+    "palette": ["#e5513f", "#f4bd4f", "#130808"]
+  },
+  {
+    "id": "after-hours",
+    "title": "After Hours",
+    "thumbnail": "after-hours.svg",
+    "musicUrl": "after-hours.mp3",
+    "duration": "4:51",
+    "artistName": "Nova Lane",
+    "popularity": 87,
+    "palette": ["#b5073b", "#5e0b7c", "#100308"]
+  },
+  {
+    "id": "ocean-drive",
+    "title": "Ocean Drive",
+    "thumbnail": "ocean-drive.svg",
+    "musicUrl": "ocean-drive.mp3",
+    "duration": "3:46",
+    "artistName": "Luna Bay",
+    "popularity": 86,
+    "palette": ["#10e0d0", "#f7698b", "#031820"]
+  },
+  {
+    "id": "electric-feel",
+    "title": "Electric Feel",
+    "thumbnail": "electric-feel.svg",
+    "musicUrl": "electric-feel.mp3",
+    "duration": "3:49",
+    "artistName": "MGMT",
+    "popularity": 94,
+    "palette": ["#ffe156", "#00a878", "#0f1504"]
+  },
+  {
+    "id": "crimson-sky",
+    "title": "Crimson Sky",
+    "thumbnail": "crimson-sky.svg",
+    "musicUrl": "crimson-sky.mp3",
+    "duration": "4:08",
+    "artistName": "Aria North",
+    "popularity": 83,
+    "palette": ["#ec2246", "#f49f0a", "#150405"]
+  },
+  {
+    "id": "golden-hour",
+    "title": "Golden Hour",
+    "thumbnail": "golden-hour.svg",
+    "musicUrl": "golden-hour.mp3",
+    "duration": "3:29",
+    "artistName": "JVKE",
+    "popularity": 95,
+    "palette": ["#ffd166", "#ef476f", "#171006"]
+  },
+  {
+    "id": "northern-lights",
+    "title": "Northern Lights",
+    "thumbnail": "northern-lights.svg",
+    "musicUrl": "northern-lights.mp3",
+    "duration": "4:44",
+    "artistName": "Atlas Echo",
+    "popularity": 82,
+    "palette": ["#7cf7d4", "#5773ff", "#061117"]
+  }
+]

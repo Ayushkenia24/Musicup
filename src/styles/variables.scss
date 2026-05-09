@@ -1,0 +1,30 @@
+$font-family-base: 'Inter', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+
+$color-void: #050403;
+$color-black: #000000;
+$color-white: #ffffff;
+$color-muted: rgba(255, 255, 255, 0.58);
+$color-soft: rgba(255, 255, 255, 0.78);
+$color-line: rgba(255, 255, 255, 0.11);
+$color-glass: rgba(255, 255, 255, 0.075);
+$color-glass-strong: rgba(255, 255, 255, 0.12);
+$color-shadow: rgba(0, 0, 0, 0.38);
+
+$radius-sm: 8px;
+$radius-md: 12px;
+$radius-lg: 18px;
+$radius-xl: 24px;
+$ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+$ease-smooth: cubic-bezier(0.45, 0, 0.22, 1);
+
+$z-background: 0;
+$z-content: 2;
+$z-floating: 20;
+$z-drawer: 40;
+
+$bp-xl: 1440px;
+$bp-lg: 1180px;
+$bp-md: 1024px;
+$bp-sm: 700px;
+$bp-xs: 480px;
+$bp-xxs: 375px;

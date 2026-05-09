@@ -1,0 +1,27 @@
+{
+  "name": "musicup-music-player-ui",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "generate:assets": "node scripts/generate-assets.mjs"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.6",
+    "framer-motion": "^12.11.0",
+    "react": "^18.3.1",
+    "react-bootstrap": "^2.10.10",
+    "react-dom": "^18.3.1",
+    "react-icons": "^5.5.0",
+    "react-router-dom": "^6.30.1"
+  },
+  "devDependencies": {
+    "@breezystack/lamejs": "^1.2.7",
+    "@vitejs/plugin-react": "^4.4.1",
+    "sass": "^1.87.0",
+    "vite": "^6.3.5"
+  }
+}

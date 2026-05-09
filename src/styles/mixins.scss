@@ -1,0 +1,81 @@
+@use './variables' as *;
+
+@mixin respond-down($breakpoint) {
+  @if $breakpoint == xl {
+    @media (max-width: $bp-xl) {
+      @content;
+    }
+  } @else if $breakpoint == lg {
+    @media (max-width: $bp-lg) {
+      @content;
+    }
+  } @else if $breakpoint == md {
+    @media (max-width: $bp-md) {
+      @content;
+    }
+  } @else if $breakpoint == sm {
+    @media (max-width: $bp-sm) {
+      @content;
+    }
+  } @else if $breakpoint == xs {
+    @media (max-width: $bp-xs) {
+      @content;
+    }
+  } @else if $breakpoint == xxs {
+    @media (max-width: $bp-xxs) {
+      @content;
+    }
+  }
+}
+
+@mixin glass-surface($alpha: 0.08, $blur: 18px) {
+  background: rgba(255, 255, 255, $alpha);
+  border: 1px solid rgba(255, 255, 255, 0.075);
+  box-shadow: 0 20px 55px rgba(0, 0, 0, 0.26);
+  backdrop-filter: blur($blur);
+}
+
+@mixin text-ellipsis {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+@mixin button-reset {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  padding: 0;
+}
+
+@mixin focus-ring {
+  &:focus-visible {
+    outline: 2px solid rgba(255, 255, 255, 0.82);
+    outline-offset: 3px;
+  }
+}
+
+@mixin custom-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.2) transparent;
+
+  &::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  &::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.16);
+    border-radius: 999px;
+  }
+
+  &::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.28);
+  }
+}

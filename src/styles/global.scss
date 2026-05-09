@@ -1,0 +1,98 @@
+@use './variables' as *;
+@use './animations';
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+  background: $color-void;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background: $color-void;
+  color: $color-white;
+  font-family: $font-family-base;
+  font-size: 14px;
+  text-rendering: geometricPrecision;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+::selection {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.tooltip {
+  --bs-tooltip-bg: rgba(20, 20, 20, 0.94);
+  --bs-tooltip-color: #ffffff;
+  --bs-tooltip-border-radius: 8px;
+  --bs-tooltip-font-size: 11px;
+}
+
+.dropdown-menu {
+  --bs-dropdown-bg: rgba(20, 20, 20, 0.95);
+  --bs-dropdown-border-color: rgba(255, 255, 255, 0.1);
+  --bs-dropdown-link-color: rgba(255, 255, 255, 0.8);
+  --bs-dropdown-link-hover-bg: rgba(255, 255, 255, 0.08);
+  --bs-dropdown-link-hover-color: #ffffff;
+  --bs-dropdown-link-active-bg: rgba(255, 255, 255, 0.12);
+  --bs-dropdown-padding-y: 0.45rem;
+  min-width: 180px;
+  border-radius: 12px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.42);
+  backdrop-filter: blur(18px);
+}
+
+.dropdown-item {
+  border-radius: 8px;
+  margin: 0 6px;
+  width: calc(100% - 12px);
+  font-size: 13px;
+}

@@ -1,0 +1,134 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.sidebar {
+  position: sticky;
+  top: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  padding: 23px 0 22px;
+}
+
+.sidebar__logo {
+  @include focus-ring;
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: 0;
+}
+
+.sidebar__nav {
+  display: grid;
+  gap: 18px;
+  margin-top: 22px;
+}
+
+.sidebar__link {
+  @include focus-ring;
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 18px;
+  width: fit-content;
+  color: rgba(255, 255, 255, 0.42);
+  font-size: 13px;
+  font-weight: 500;
+  transition:
+    color 180ms ease,
+    transform 180ms ease;
+
+  &:hover {
+    color: rgba(255, 255, 255, 0.82);
+    transform: translateX(2px);
+  }
+
+  &.is-active {
+    color: #fff;
+  }
+}
+
+.sidebar__link-icon {
+  display: none;
+  flex: 0 0 auto;
+  width: 17px;
+  height: 17px;
+}
+
+.sidebar__indicator {
+  position: absolute;
+  left: -14px;
+  width: 3px;
+  height: 16px;
+  border-radius: 999px;
+  background: #fff;
+  box-shadow: 0 0 18px rgba(255, 255, 255, 0.5);
+}
+
+.sidebar__profile {
+  display: grid;
+  place-items: center;
+  width: 31px;
+  height: 31px;
+  margin-top: auto;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.08);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+  overflow: hidden;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}
+
+@include respond-down(sm) {
+  .sidebar {
+    display: none;
+  }
+}
+
+@media (max-width: 900px) and (min-width: 701px) {
+  .sidebar {
+    align-items: center;
+    padding-top: 23px;
+  }
+
+  .sidebar__logo .brand-logo__text,
+  .sidebar__link-label {
+    display: none;
+  }
+
+  .sidebar__nav {
+    gap: 13px;
+    margin-top: 28px;
+  }
+
+  .sidebar__link {
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.055);
+
+    &:hover,
+    &.is-active {
+      background: rgba(255, 255, 255, 0.12);
+      transform: translateY(-1px);
+    }
+  }
+
+  .sidebar__link-icon {
+    display: block;
+  }
+
+  .sidebar__indicator {
+    left: -9px;
+    height: 18px;
+  }
+}
